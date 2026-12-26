@@ -1,0 +1,23 @@
+Package: ferrotune
+Architecture: amd64
+Version: 0.3.0
+Priority: optional
+Section: sound
+Maintainer: Ferrotune <noreply@example.invalid>
+Installed-Size: 47192
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libxcb1 (>= 1.12), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libfontconfig1, libvulkan1, libwayland-client0
+Recommends: mesa-vulkan-drivers, xdg-desktop-portal, kwalletmanager | gnome-keyring
+Filename: pool/main/f/ferrotune/ferrotune_0.3.0_amd64.deb
+Size: 14050764
+MD5sum: 78e65d5eede782fae2afa70a7fc5bb0d
+SHA1: ef407d26aa46c2b3ae77f48020c2111c817e3ba3
+SHA256: 1eabc94e98d64edab9b152744e83457e009802513f370093630167b2790ff220
+SHA512: ada2543573986db020da87f89089e5e4674d514acc59e00d2bb208dd32293e626e4dd30b583cbe504978e726610d944e3527fdcfdc952e2fddbac2ecf2e77fc1
+Homepage: https://github.com/nafdev01/ferrotune
+Description: Personal music player for Spotify Premium
+ Plays music and podcasts from your own Spotify Premium account, shows your
+ library, searches, and controls your other devices.
+ .
+ Sound needs Spotify Soloist, which you download from Spotify yourself.
+ Ferrotune is not made or approved by Spotify.
+

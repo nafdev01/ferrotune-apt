@@ -1,0 +1,20 @@
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sat, 26 Dec 2026 22:22:38 +0000
+Label: Ferrotune
+Origin: Ferrotune
+Suite: stable
+MD5Sum:
+ d594741b89c1df57bbaf7ba8c5aab603             3439 main/binary-amd64/Packages
+ f1aab282f7bf75060a5f3b3383d2cdb9             1160 main/binary-amd64/Packages.gz
+SHA1:
+ 6c8bab423e5ea9d339f3e49b48657c8c8ab7ead6             3439 main/binary-amd64/Packages
+ 3505af4235aa8d2e4afae1c077c162e7e5b329ff             1160 main/binary-amd64/Packages.gz
+SHA256:
+ a053d05d361518a79db526fddf2017f881cbf6d349e1a1dae2a137c48d1f486f             3439 main/binary-amd64/Packages
+ 4e4b788ceda5d09970365a894ebfd2e5d27882669946b51ab95dbf71873517ef             1160 main/binary-amd64/Packages.gz
+SHA512:
+ 5def49ba585168f69392a2a961a1e14a0b1436c43e3217211f5652ea5c7cc0de604fce936b8cf39d032829882bec3e9d736e3d55b138319ac154c29269183ec0             3439 main/binary-amd64/Packages
+ 48c116b653fe53db502a883486809cab76c1883e7bbcfb443100bc523f2f6c710a714a97c17792b89076a93db2db9a6b55cdefcc152c4623b016b57e422f20b8             1160 main/binary-amd64/Packages.gz
